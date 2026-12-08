@@ -1,8 +1,7 @@
 # Working rules
 
-The conventions we give coding agents (Claude Code and others) on our projects, taken from our private instruction
-files with project names, paths, hosts and credentials removed. Drop the parts you want into your own `CLAUDE.md`
-or `AGENTS.md`.
+The conventions we give coding agents (Claude Code and others) on our projects. Drop the parts you want into your
+own `CLAUDE.md` or `AGENTS.md`.
 
 ## How to work
 
