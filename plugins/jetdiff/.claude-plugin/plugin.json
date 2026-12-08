@@ -1,0 +1,11 @@
+{
+  "name": "jetdiff",
+  "description": "Open GitHub pull requests, commits, branches and your own changes in jetdiff's IDE-style side-by-side diff, through its MCP App, and link PRs through jetdiff.com.",
+  "author": { "name": "Palash Bansal", "url": "https://github.com/repalash" },
+  "homepage": "https://jetdiff.com",
+  "repository": "https://github.com/repalash/jetdiff",
+  "license": "MIT",
+  "mcpServers": {
+    "jetdiff": { "type": "http", "url": "https://jetdiff.com/mcp" }
+  }
+}

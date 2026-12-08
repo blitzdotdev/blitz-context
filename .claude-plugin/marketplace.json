@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "blitz",
+  "description": "blitz.dev's tools for AI agents: Agent Socket, teenyapp, teenybase, jetdiff, mailmint, and a guide to all of them.",
+  "owner": {
+    "name": "blitz.dev",
+    "url": "https://blitz.dev"
+  },
+  "plugins": [
+    {
+      "name": "blitz",
+      "source": "./plugins/blitz",
+      "description": "One `about` tool that tells your agent what blitz.dev's tools are and when to use each.",
+      "category": "productivity"
+    },
+    {
+      "name": "agent-socket",
+      "source": "./plugins/agent-socket",
+      "description": "Work in the user's browser tab, Blender, terminal or web app through an Agent Socket link; MCP server for harnesses that block web requests.",
+      "category": "productivity"
+    },
+    {
+      "name": "jetdiff",
+      "source": "./plugins/jetdiff",
+      "description": "Open pull requests, commits and your own changes in jetdiff's IDE-style diff (MCP App), and link PRs through jetdiff.com.",
+      "category": "development"
+    },
+    {
+      "name": "teenyapp",
+      "source": "./plugins/teenyapp",
+      "description": "Publish a full-stack app with a database, auth and storage from a chat, with one HTTPS call and no account.",
+      "author": {
+        "name": "blitz.dev",
+        "url": "https://blitz.dev"
+      },
+      "homepage": "https://teenyapp.com",
+      "category": "development"
+    },
+    {
+      "name": "teenybase",
+      "source": {
+        "source": "git-subdir",
+        "url": "teenybase/teenybase",
+        "path": "plugin"
+      },
+      "description": "Skills for building backends with teenybase on Cloudflare Workers and D1: config, auth, access rules, migrations and deployment.",
+      "homepage": "https://teenybase.com",
+      "category": "development"
+    },
+    {
+      "name": "mailmint",
+      "source": {
+        "source": "git-subdir",
+        "url": "blitzdotdev/mailmint",
+        "path": "skills"
+      },
+      "description": "Disposable inboxes on your own Cloudflare account: create an address, wait for the verification code or link.",
+      "author": {
+        "name": "blitz.dev",
+        "url": "https://blitz.dev"
+      },
+      "homepage": "https://github.com/blitzdotdev/mailmint",
+      "license": "Apache-2.0",
+      "category": "development",
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "anatomy",
+      "source": "./plugins/anatomy",
+      "description": "Crafted, interactive isometric SVG figures that explain a technical idea as a physical object (by Ryan, wheresryan22; MIT).",
+      "author": {
+        "name": "Ryan (wheresryan22)",
+        "url": "https://github.com/wheresryan22/anatomy"
+      },
+      "license": "MIT",
+      "category": "design"
+    }
+  ]
+}

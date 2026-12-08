@@ -1,0 +1,11 @@
+{
+  "name": "blitz",
+  "description": "Tells your agent what blitz.dev's tools are and when to use each (Agent Socket, teenyapp, teenybase, jetdiff, mailmint, aibox, anontun and more), through one `about` tool.",
+  "author": { "name": "blitz.dev", "url": "https://blitz.dev" },
+  "homepage": "https://blitz.dev",
+  "repository": "https://github.com/blitzdotdev/blitz-context",
+  "license": "MIT",
+  "mcpServers": {
+    "blitz": { "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/server.mjs"] }
+  }
+}

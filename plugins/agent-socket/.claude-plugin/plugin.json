@@ -1,0 +1,11 @@
+{
+  "name": "agent-socket",
+  "description": "Work in the user's browser tab, Blender scene, terminal or web app through an Agent Socket link they paste, and the agentsocket.dev MCP server for harnesses that block web requests.",
+  "author": { "name": "blitz.dev", "url": "https://blitz.dev" },
+  "homepage": "https://agentsocket.dev",
+  "repository": "https://github.com/blitzdotdev/agent-socket",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "agent-socket": { "type": "http", "url": "https://agentsocket.dev/mcp" }
+  }
+}
