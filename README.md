@@ -40,3 +40,8 @@ The unslop credit, as its license asks: unslop was created by Damir Sokolovsky
 
 Refresh a third-party skill from its upstream rather than editing it here, and update the commit in the table
 above.
+
+## License
+
+Our own files (the working rules and these READMEs) are MIT, see [LICENSE](LICENSE). Each skill in `skills/`
+keeps its own license, listed above.
